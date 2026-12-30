@@ -1,4 +1,4 @@
-### Hi, I'm azukiyo-dev
+### Hi, I'm azu
 
 42 student since 2024.
 
